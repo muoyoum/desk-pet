@@ -22,9 +22,9 @@
 
 ## 下载与运行
 
-1. 打开 [Releases 页面](https://github.com/muoyoum/desk-pet/releases)，下载最新版本的 `桌面宠物.exe`
+1. 打开 [Releases 页面](https://github.com/muoyoum/desk-pet/releases)，下载最新版本附件（页面显示名为「桌面宠物.exe」，实际下载文件名为 `desk-pet-v1.0.0.exe`，内容一致，可自行改名）
 2. 建议新建一个专用文件夹存放 exe（首次运行会在同目录自动生成 `config.json` 和 `Gif/` 素材目录）
-3. 双击 `桌面宠物.exe` 启动
+3. 双击 exe 启动，文件名不影响运行
 
 > Windows 可能弹出 SmartScreen「未知发布者」蓝色提示，选择「更多信息 → 仍要运行」即可。本程序未做代码签名证书，属正常现象。
 >
@@ -36,7 +36,7 @@
 
 ```
 桌面宠物/
-├── 桌面宠物.exe        # 主程序
+├── desk-pet-v1.0.0.exe # 主程序（可改名为 桌面宠物.exe，文件名不影响运行）
 ├── config.json        # 首次运行自动生成，全局配置
 └── Gif/               # 全部宠物素材
     └── <宠物名>/
