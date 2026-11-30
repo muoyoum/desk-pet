@@ -1,0 +1,5 @@
+# 宠物素材目录
+# 运行程序并新增宠物后，会在本目录下生成：
+#   Gif/<宠物名>/pet.json
+#   Gif/<宠物名>/{idle,hover,drag,sleep,special}/*.gif
+# 详见根目录 README.md
